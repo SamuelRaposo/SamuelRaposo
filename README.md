@@ -4,7 +4,12 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:1D4ED8,100:06B6D4&height=200&section=header&text=Samuel%20Raposo&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=IT%20Infrastructure%20%7C%20Software%20Development&descSize=15&descAlignY=55" />
 </div>
 
-<h1 align="center">Olá! Eu sou Samuel Antonio Martins Raposo 👋</h1>
+<div align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=212121&center=true&vCenter=true&width=1000&lines=Ol%C3%A1!+Eu+sou+Samuel+Antonio+Martins+Raposo+%F0%9F%91%8B"
+    alt="Olá! Eu sou Samuel Antonio Martins Raposo"
+  />
+</div>
 
 <h3 align="center">
   Analista de Suporte Pleno | Infraestrutura de TI | Desenvolvedor
