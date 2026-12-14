@@ -1,22 +1,32 @@
-<!-- ================================================== -->
+<!-- BANNER ANIMADO -->
 
-<!-- BANNER PRINCIPAL -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:1D4ED8,100:06B6D4&height=200&section=header&text=Samuel%20Raposo&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=IT%20Infrastructure%20%7C%20Software%20Development&descSize=15&descAlignY=55" />
+</div>
 
-<!-- ================================================== -->
+<div align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=212121&center=true&vCenter=true&width=1000&lines=Ol%C3%A1!+Eu+sou+Samuel+Antonio+Martins+Raposo+%F0%9F%91%8B"
+    alt="Olá! Eu sou Samuel Antonio Martins Raposo"
+  />
+</div>
 
-<div align="center">   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:1D4ED8,100:06B6D4&height=200&section=header&text=Samuel%20Raposo&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=IT%20Infrastructure%20%7C%20Software%20Development&descSize=15&descAlignY=55" /> </div>
-
-<div align="center">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=212121&center=true&vCenter=true&width=1000&lines=Ol%C3%A1!+Eu+sou+Samuel+Antonio+Martins+Raposo+%F0%9F%91%8B" alt="Olá! Eu sou Samuel Antonio Martins Raposo" /> </div>
-
-<h3 align="center">   Analista de Suporte Pleno | Infraestrutura de TI | Desenvolvedor </h3>
+<h3 align="center">
+  Analista de Suporte Pleno | Infraestrutura de TI | Desenvolvedor
+</h3>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Infraestrutura+e+tecnologia+corporativa.;Desenvolvimento+de+software+e+APIs.;Automatizando+processos+com+programacao.;Transformando+ideias+em+solucoes!" alt="Animação de apresentação" />
 </div>
 
 👨‍💻 Sobre mim
-
-<div align="center">   <img src="./assets/gifs/programador.gif" width="400" alt="Animação de programador trabalhando" /> </div>
+<div align="center">
+  <img
+    src="./assets/gifs/programador.gif"
+    width="400"
+    alt="Animação de programador trabalhando"
+  />
+</div>
 
 Sou profissional de Tecnologia da Informação, atuando como Analista de Suporte Pleno, com experiência em infraestrutura corporativa, administração de ambientes Windows, redes, CFTV, cloud computing, sistemas ERP TOTVS Protheus e desenvolvimento de soluções tecnológicas.
 
@@ -24,9 +34,9 @@ Atuo na sustentação e evolução do ambiente tecnológico de uma operação de
 
 Tenho experiência com o ERP TOTVS Protheus, participando de atividades relacionadas à administração, sustentação e melhoria dos processos tecnológicos da empresa.
 
-Paralelamente, estudo Análise e Desenvolvimento de Sistemas na Universidade Anhanguera e desenvolvo soluções utilizando tecnologias Backend, Frontend e Mobile, buscando transformar necessidades reais em aplicações eficientes.
+Paralelamente, estudo Analise e Desenvolvimento de Sistemas na Universidade Anhanguera, e desenvolvo soluções utilizando tecnologias Backend, Frontend e Mobile, buscando transformar necessidades reais em aplicações eficientes.
 
-🎯 O que me motiva
+🎯 O que me motiva:
 
 Resolver problemas através da tecnologia.
 
@@ -34,7 +44,7 @@ Automatizar processos e tarefas operacionais.
 
 Desenvolver aplicações e APIs.
 
-Projetar soluções de infraestrutura.
+Projetar e soluções de infraestrutura.
 
 Integrar sistemas e otimizar processos empresariais.
 
@@ -44,69 +54,59 @@ Aprender continuamente e evoluir como desenvolvedor.
 
 💻 Desenvolvimento de software
 
-<div align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,java,spring,dart,flutter" /> </div>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,java,spring,dart,flutter" />
+</div>
 
 ⚙️ Backend e tecnologias em desenvolvimento
 
-<div align="center">   <img src="https://skillicons.dev/icons?i=nestjs,nextjs,postgres" /> </div>
-
-Tecnologia
-
-Aplicação
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nestjs,nextjs,postgres" />
+</div>
 
 Node.js
 
-Desenvolvimento Backend
-
 NestJS
-
-Arquitetura e desenvolvimento de APIs
 
 Next.js
 
-Desenvolvimento Web
-
 Java
-
-Desenvolvimento de aplicações
 
 Spring MVC
 
-Desenvolvimento Backend
-
 APIs REST
 
-Integração entre sistemas
-
 PostgreSQL
-
-Banco de dados relacional
 
 ☁️ Infraestrutura, Cloud e DevOps
 
 <div align="center">
-  <img src="./assets/gifs/itsupport.gif" width="350" alt="Animação de suporte e infraestrutura de TI" />
+  <img
+    src="./assets/gifs/itsupport.gif"
+    width="350"
+    alt="Animação de programador trabalhando"
+  />
 </div>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=aws,docker,linux,windows,git,github,vscode" />
 </div>
 
-AWS e TOTVS T-Cloud.
+AWS e TOTVS T-Cloud
 
-Docker e Docker Swarm.
+Docker e Docker Swarm
 
-Hyper-V e virtualização.
+Hyper-V
 
-Windows Server.
+Windows Server
 
-Active Directory e GPO.
+Active Directory e GPO
 
-PowerShell e automação administrativa.
+PowerShell
 
-Redes TCP/IP e VLAN.
+Redes TCP/IP e VLAN
 
-Fortinet FortiGate.
+Fortinet FortiGate
 
 🏢 Sistemas corporativos e ferramentas
 
@@ -117,15 +117,15 @@ Fortinet FortiGate.
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
 </div>
 
-TOTVS Protheus: Backoffice, SIGALOJA, SIGAEST, SIGAFAT, SIGACFG e APSDU.
+TOTVS Protheus: BACKOFFICE, SIGACFG E APSDU.
 
-GLPI: gerenciamento de chamados e atendimento de TI.
+GLPI: gerenciamento de chamados.
 
-Trello: organização de atividades e desenvolvimento ágil.
+TRELLO: Organização para Desenvolvimento e Atividades Ágeis.
 
-RustDesk: implantação de servidores internos para suporte remoto.
+RustDesk: Instalação em servidores Internos da empresa para suporte remoto.
 
-Cisco Packet Tracer: simulação e laboratórios de redes.
+Cisco Packet Tracer: laboratórios de redes.
 
 🚀 Projetos e experiências
 
@@ -133,17 +133,7 @@ Cisco Packet Tracer: simulação e laboratórios de redes.
 
 Projeto de desenvolvimento de uma aplicação web para controle financeiro pessoal e familiar, com arquitetura preparada para evolução futura como SaaS.
 
-Stack planejada:
-
-Node.js
-
-NestJS
-
-Next.js
-
-PostgreSQL
-
-Docker
+Stack planejada: Node.js, NestJS, Next.js, PostgreSQL e Docker.
 
 📦 Gestão e controle de estoque
 
@@ -167,13 +157,9 @@ Tecnologias: PowerShell, Active Directory, GPO, AWS e Docker.
 
 Experiência com sustentação de ERP, infraestrutura de filiais, melhoria de processos operacionais e integração de soluções tecnológicas com TOTVS Protheus.
 
-📚 Formação acadêmica e estudos
+📚 Atualmente estudando
 
-Análise e Desenvolvimento de Sistemas
-
-Universidade Anhanguera — Unidade Sete Lagoas/MG.
-
-🎓 Atualmente estudando
+Análise e Desenvolvimento de Sistemas. - Anhanguera Unidade: Sete lagoas/mg - i(3213)U
 
 Arquitetura de aplicações Backend.
 
@@ -202,30 +188,14 @@ Engenharia de software.
 
 🤝 Vamos nos conectar?
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/samuel-raposo-76482922a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+<div align="center">   <a href="https://www.linkedin.com/in/samuel-raposo-76482922a/">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <a href="https://github.com/SamuelRaposo">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a> </div>
 
-  <a href="https://github.com/SamuelRaposo">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
-
-<div align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=SamuelRaposo&style=for-the-badge&color=0e75b6&label=VISITAS+NO+PERFIL" />
+<div align="center">   <img src="https://komarev.com/ghpvc/?username=SamuelRaposo&style=for-the-badge&color=0e75b6&label=VISITAS+NO+PERFIL" />
 
   <h3>💡 Tecnologia é transformar ideias em soluções!</h3>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Always+learning.+Always+evolving." />
-
-</div>
-
-<!-- ================================================== -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Always+learning.+Always+evolving." /> </div>
 
 <!-- RODAPÉ ANIMADO -->
-
-<!-- ================================================== -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:09090B&height=120&section=footer" />
