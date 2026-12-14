@@ -20,6 +20,13 @@
 </div>
 
 👨‍💻 Sobre mim
+<div align="center">
+  <img
+    src="./assets/gifs/programador.gif"
+    width="400"
+    alt="Animação de programador trabalhando"
+  />
+</div>
 
 Sou profissional de Tecnologia da Informação, atuando como Analista de Suporte Pleno, com experiência em infraestrutura corporativa, administração de ambientes Windows, redes, CFTV, cloud computing, sistemas ERP TOTVS Protheus e desenvolvimento de soluções tecnológicas.
 
