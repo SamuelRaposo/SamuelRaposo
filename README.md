@@ -4,7 +4,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:1D4ED8,100:06B6D4&height=200&section=header&text=Samuel%20Raposo&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=IT%20Infrastructure%20%7C%20Software%20Development&descSize=15&descAlignY=55" />
 </div>
 
-<h1 align="center">Olá! Eu sou Samuel Raposo 👋</h1>
+<h1 align="center">Olá! Eu sou Samuel Antonio Martins Raposo 👋</h1>
 
 <h3 align="center">
   Analista de Suporte Pleno | Infraestrutura de TI | Desenvolvedor
@@ -16,13 +16,13 @@
 
 👨‍💻 Sobre mim
 
-Sou profissional de Tecnologia da Informação, atuando como Analista de Suporte Pleno, com experiência em infraestrutura corporativa, administração de ambientes Windows, redes, cloud computing, sistemas ERP e desenvolvimento de soluções tecnológicas.
+Sou profissional de Tecnologia da Informação, atuando como Analista de Suporte Pleno, com experiência em infraestrutura corporativa, administração de ambientes Windows, redes, CFTV, cloud computing, sistemas ERP TOTVS Protheus e desenvolvimento de soluções tecnológicas.
 
 Atuo na sustentação e evolução do ambiente tecnológico de uma operação de varejo com múltiplas filiais, trabalhando com servidores, redes corporativas, Active Directory, segurança, suporte e integração de sistemas.
 
 Tenho experiência com o ERP TOTVS Protheus, participando de atividades relacionadas à administração, sustentação e melhoria dos processos tecnológicos da empresa.
 
-Paralelamente, estudo e desenvolvo soluções utilizando tecnologias Backend, Frontend e Mobile, buscando transformar necessidades reais em aplicações eficientes.
+Paralelamente, estudo Analise e Desenvolvimento de Sistemas na Universidade Anhanguera, e desenvolvo soluções utilizando tecnologias Backend, Frontend e Mobile, buscando transformar necessidades reais em aplicações eficientes.
 
 🎯 O que me motiva:
 
@@ -32,7 +32,7 @@ Automatizar processos e tarefas operacionais.
 
 Desenvolver aplicações e APIs.
 
-Projetar soluções de infraestrutura.
+Projetar e soluções de infraestrutura.
 
 Integrar sistemas e otimizar processos empresariais.
 
@@ -97,11 +97,13 @@ Fortinet FortiGate
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
 </div>
 
-TOTVS Protheus: SIGALOJA, SIGAEST, SIGAFAT e SIGACFG.
+TOTVS Protheus: BACKOFFICE, SIGACFG E APSDU.
 
 GLPI: gerenciamento de chamados.
 
-RustDesk: suporte remoto.
+TRELLO: Organização para Desenvolvimento e Atividades Ágeis.
+
+RustDesk: Instalação em servidores Internos da empresa para suporte remoto.
 
 Cisco Packet Tracer: laboratórios de redes.
 
@@ -137,7 +139,7 @@ Experiência com sustentação de ERP, infraestrutura de filiais, melhoria de pr
 
 📚 Atualmente estudando
 
-Análise e Desenvolvimento de Sistemas.
+Análise e Desenvolvimento de Sistemas. - Anhanguera Unidade: Sete lagoas/mg - i(3213)U
 
 Arquitetura de aplicações Backend.
 
