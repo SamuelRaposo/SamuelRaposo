@@ -81,6 +81,14 @@ PostgreSQL
 ☁️ Infraestrutura, Cloud e DevOps
 
 <div align="center">
+  <img
+    src="./assets/gifs/itsupport.gif"
+    width="350"
+    alt="Animação de programador trabalhando"
+  />
+</div>
+
+<div align="center">
   <img src="https://skillicons.dev/icons?i=aws,docker,linux,windows,git,github,vscode" />
 </div>
 
